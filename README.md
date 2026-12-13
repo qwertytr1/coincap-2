@@ -2,6 +2,8 @@
 
 A crypto market tracker: top coins by market cap with **live prices over WebSocket**, candlestick charts and a personal watchlist.
 
+**Live demo: [coincap-2.vercel.app](https://coincap-2.vercel.app/)**
+
 ![Markets](docs/markets.png)
 
 ![Coin page](docs/coin.png)
